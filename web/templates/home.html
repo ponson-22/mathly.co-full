@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathly.co — make things easier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+
+<body>
+    <header>
+        <h2 class ="logo">mathly.co</h2>
+
+    <nav class="navigation">
+        <a class="nav-item nav-link" id="login" href="{{ url_for('auth.login') }}">Login</a>
+        <a class="nav-item nav-link" id="signUp" href="{{ url_for('auth.signup') }}">Sign Up</a>
+        </header>
+    </nav>
+</body>
+
+<div class = "layout">
+
+    <!-- sidebar here -->
+    <!-- if you see this sorry ang GULO AHHAHAHA -->
+
+    <aside class="sidebar">
+        <a href="{{ url_for('problemcreate.html') }}">
+            <span class="sidebar-action-icon">+</span>
+            Request a Problem
+        </a>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="sidebar-link-active">Answer Feed</a>
+            <a href="#" class="sidebar-link">Question Repository</a>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <p class="sidebar-heading">Browse by Topic</p>
+        <<nav class="sidebar-tags">
+            <a href="#" class="sidebar-tag">Algebra</a>
+            <a href="#" class="sidebar-tag">Geometry</a>
+            <a href="#" class="sidebar-tag">Calculus</a>
+            <a href="#" class="sidebar-tag">Statistics</a>
+            <a href="#" class="sidebar-tag">Trigonometry</a>
+        </nav>
+    </aside>
+
+    <!-- main here -->
+    <!-- naguguluhan ako brhhshsh -->
+
+    <main class="feed">
+        <div class="feed-header">
+            <h1>Answer Feed</h1>
+            <p class="feed-sub">latest answers</p>  
+        </div>
+
+        <article class="problem-card">
+            <div class="problem-meta">
+                <span class="tag-pill calculus">Calculus</span>
+                <span class="problem-time">Answered 2 hours ago</span>
+            </div>
+
+                <p class="problem-statement">
+                    Evaluate the limit:
+                    <span class="math-expr">lim<sub>x→0</sub> (sin 3x) / x</span>
+                </p>
+                <div class="solution-preview">
+                    <span class="step-icon">&#10003;</span>
+                    <div>
+                        <p class="solution-label">Step-by-step solution</p>
+                        <p class="solution-snippet">Rewrite using the standard limit identity, factor out the
+                            constant 3, then apply the squeeze theorem to confirm convergence&hellip;</p>
+                    </div>
+                </div>
+                <a href="#" class="view-link">View full solution &rarr;</a>
+            </article>
+  <article class="problem-card">
+                <div class="problem-meta">
+                    <span class="tag-pill algebra">Algebra</span>
+                    <span class="problem-time">Answered 40 minutes ago</span>
+                </div>
+                <p class="problem-statement">
+                    Solve for <em>x</em>:
+                    <span class="math-expr">2<sup>x+1</sup> + 2<sup>x</sup> = 24</span>
+                </p>
+                <div class="solution-preview">
+                    <span class="step-icon">&#10003;</span>
+                    <div>
+                        <p class="solution-label">Step-by-step solution</p>
+                        <p class="solution-snippet">Factor out the common base term 2&#x2093;, simplify the
+                            left-hand side into a single coefficient, then isolate&hellip;</p>
+                    </div>
+                </div>
+                <a href="#" class="view-link">View full solution &rarr;</a>
+            </article>
+ 
+            <article class="problem-card">
+                <div class="problem-meta">
+                    <span class="tag-pill geometry">Geometry</span>
+                    <span class="problem-time">Answered 2 hours ago</span>
+                </div>
+                <p class="problem-statement">
+                    A right circular cone has a base radius of 6 cm and a height of 8 cm.
+                    Find its slant height and total surface area.
+                </p>
+                <div class="solution-preview">
+                    <span class="step-icon">&#10003;</span>
+                    <div>
+                        <p class="solution-label">Step-by-step solution</p>
+                        <p class="solution-snippet">Apply the Pythagorean relationship between radius, height,
+                            and slant height, then substitute into the surface area formula&hellip;</p>
+                    </div>
+                </div>
+                <a href="#" class="view-link">View full solution &rarr;</a>
+            </article>
+ 
+            <article class="problem-card">
+                <div class="problem-meta">
+                    <span class="tag-pill statistics">Statistics</span>
+                    <span class="problem-time">Answered yesterday</span>
+                </div>
+                <p class="problem-statement">
+                    A coin is flipped 5 times. What is the probability of getting exactly 3 heads?
+                </p>
+                <div class="solution-preview">
+                    <span class="step-icon">&#10003;</span>
+                    <div>
+                        <p class="solution-label">Step-by-step solution</p>
+                        <p class="solution-snippet">Identify this as a binomial probability problem, compute the
+                            relevant combination, then multiply by the probability of each outcome&hellip;</p>
+                    </div>
+                </div>
+                <a href="#" class="view-link">View full solution &rarr;</a>
+            </article>
+        </main>
+    </div>
+</body>
+ 
+</html>

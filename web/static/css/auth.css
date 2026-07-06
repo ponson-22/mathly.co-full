@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    min-height:100vh;
+    background: linear-gradient(135deg, #f3e7fb 0%, #e8eef9 50%, #fdf2f8 100%);
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background: purple;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+.logo {
+    color: #fff;
+    user-select: none;
+    font-size: 2em;
+    font-weight: 700;
+    text-transform: lowercase;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.navigation a {
+    position: relative;
+    font-size: 1.1em;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+}
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.5s ease-in-out;
+}
+
+.navigation a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.navigation .btnLogin-popup {
+    width: 130px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid #fff;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: 0.5s;
+}
+
+.navigation .btnLogin-popup:hover {
+    background: #fff;
+    color: gray;
+}
+
+/* ===== Login / signup box ===== */
+.wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.form-box {
+    width: 400px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 08px 32px rgba(31, 38, 135, 0.1);
+}
+
+.form-box h2 {
+    margin-bottom: 24px;
+    color: #222;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    font-size: 1em;
+    background: transparent;
+}
+
+.input-box label {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    color: #888;
+    font-size: 1em;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -16px;
+    font-size: 0.8em;
+    color: purple;
+}
+
+.input-box .error-text {
+    display: none;
+    font-size: 0.78em;
+    color: #d33;
+    margin-top: 4px;
+}
+
+.input-box.error input {
+    border-color: #d33;
+}
+
+.input-box.error .error-text {
+    display: block;
+}
+
+.forgot-link {
+    text-align: right;
+    margin: -10px 0 20px;
+}
+
+.forgot-link a {
+    font-size: 0.85em;
+    color: #888;
+    text-decoration: none;
+}
+
+.forgot-link a:hover {
+    color: purple;
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100%;
+    height: 48px;
+    background: purple;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    color: #fff;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #6a006a;
+}
+
+.login-register {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.login-register a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-register a:hover {
+    text-decoration: underline;
+}
+
+.flash-message {
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 0.9em;
+    z-index: 100;
+}
+
+.flash-message.success {
+    background: #e3f9e5;
+    color: #1c7430;
+    border: 1px solid #b3e6bb;
+}
+
+.flash-message.error {
+    background: #fdeaea;
+    color: #b3261e;
+    border: 1px solid #f5c2c0;
+}
+
+.placeholder-text {
+    color: #666;
+    font-size: 0.95em;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    text-align: center;
+}
